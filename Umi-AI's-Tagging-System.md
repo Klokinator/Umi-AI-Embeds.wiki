@@ -56,7 +56,7 @@ By using <[Tags]>, you can add a degree of randomization that will vary up your 
 
 There are a lot of ways I could cover the <[Tags]> for Umi AI. I think the simplest way will be to start by linking you to the YAML Tags List. This is a master file that will be updated whenever the Github itself gets updated.
 
-> **[Yaml Tags List.](https://raw.githubusercontent.com/Klokinator/UnivAICharGen/master/wildcards/Yaml%20Tags.txt)**
+> **[Yaml Tags List.](https://github.com/Klokinator/UnivAICharGen/blob/master/wildcards/Yaml%20Tags.txt)**
 
 This list will be much more useful once Autocompleted Tags are in Umi, and they will be soon. Perhaps by the time you read this guide, they'll have been in for days, weeks, or even months. With an Autocompleted Tag, you'll be able to quickly string together tags that usually appear together.
 
