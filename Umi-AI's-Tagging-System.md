@@ -101,7 +101,7 @@ Speaking of which.
  - Exposed Lower
  - Visible Belly
 ```
-These tags describe different states clothing can be in. Most useful for excluding states you don't want to see. Maybe you want clothing that exposes the navel, but the boobs are visible? Try `<[Fullbody][Exposed Belly][--Exposed Upper]>`
+These tags describe different states clothing can be in. Most useful for excluding states you don't want to see. Maybe you want clothing that exposes the navel, but the boobs aren't visible? Try `<[Fullbody][Exposed Belly][--Exposed Upper]>`
 Will you get a result? I don't know! Maybe! (Autocomplete will make this much simpler to find out)
 ```python
  - Meta (Only include this tag to ensure you don't accidentally pick some Preset with one of the tags below. Maybe a Preset that has the Location tag? Could happen)
