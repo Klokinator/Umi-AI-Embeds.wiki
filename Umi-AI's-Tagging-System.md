@@ -1,45 +1,65 @@
 ![enter image description here](https://i.imgur.com/WZNSiEP.png)
+
 As of Update 0.3, Umi AI now has a tagging system that allows the user to prompt piecemeal-style random characters, settings, and scenes. These tags might seem overwhelming to get into, but once you understand them, you won't be able to live without them. In future updates, the tags will become much more versatile and more filled out. This will lead to fantastic results for randomized prompt connoisseurs.
 
 But first, let's start by defining some terms.
 
 When you type in words to form a prompt, I will be referring to those as Prompt Keywords, or, just Keywords. An example of Keywords would be:
+
 `Masterpiece, best quality (Style of Terminator:1.2), cowboy shot, no crop, (mechanical parts, Man-Machine, Cyborg, cybernetic:0.7), 1boy, aged face, 50 year old male, mature male, adult male, large body, (dark skinned male, black skin, brown skin, dark skin:1.2), military outfit, red eyes`
 
 The above prompt was my attempt at making a Terminator. Still WIP, but I digress. Every term used there is a 'final keyword insertion,' the end result that goes into a prompt to tell the AI what to make.
 
 What Umi AI can now do is create randomizable Tags which choose random Keywords, and you can call these Keywords dynamically. Let me give you an example:
+
 `SFW, 1girl, solo focus, full body, __Art Styles__, <[Camera Angle]>, <[Emotions]>,  <[Pose][--Locations]>, <[Location][--Pose]>, <[Torso][--Sexywear][--Tails]>, <[Waist][--Sexywear]>, <[Age][Female][Adult]>, <[RandHair]>`
 
 The above prompt is, essentially, the <[RandGirl]> prompt I currently have baked into Umi AI. It is the sort of thing you can do now which you could not do prior to v0.3 and is what today's post is all about.
 
 ________________________________
 Here are what those tags mean, in order of appearance:
+
 `__Art Styles__` = This is a legacy Wildcard which will eventually be converted to a YAML prompt, at which point you will call it with <[Art Styles]> instead. For now though, it inserts a random Art Style into the final prompt.
+
 `<[Camera Angle]>` = This picks a random Keyword with the Camera Angles Tag assigned to it. You might get Full Body, Portrait, Cowboy Shot, and so on.
+
 `<[Emotions]>` = This gives a character a random emotion. These can be positive, neutral, or negative, like a happy smile, a pensive expression, or sadness/anger.
+
 `<[Pose][--Location]>` = This gives the character a random pose. Its going to be either a 'specific' pose like a 'Jojo Pose' or a 'Cat Paw' pose, or it will be a mixture of arm and leg positioning, such as 'On Knees' and 'Arms Crossed.' Note that this tag excludes Locations for a reason I'll get into later.
+
 `<[Location][--Pose]>` = This puts the character inside a randomized location. For example, a Castle, a Courtyard, the Big City, New York, a Farm, and so on. Note that this tag excludes Poses for a reason I'll get into later.
+
 `<[Torso][--Sexywear]>` = This gives the character one random piece of clothing on their Torso. This could be a shirt, a blouse, a sweater, a bra, whatever. This is a SFW RandGirl prompt, so it excludes 'Sexywear' like Lingerie or fetish outfits.
+
 `<[Waist][--Sexywear][--Tails]>` = This gives the character one random piece of clothing on their Waist. This could be a pair of shorts, pants, a skirt, panties, whatever. This is a SFW RandGirl prompt, so it excludes 'Sexywear' like Lingerie or fetish outfits. I also excluded Tails because you tend to get those annoyingly often. I might change how they work in a future update.
+
 `<[Age][Female][Adult]>` = This gives the character physical parameters befitting a certain age. In this case, I've set it to the middle option, adult. Note that AI is VERY biased, so even though there are three options (Young, Adult, and Old) you mostly only get either lolis with Young, or young women with Adult. Even when using the Old tag you don't tend to get old women, and that's a shame.
+
 `<[RandHair]>` = This is actually a shortcut tag that assigns the random parameters of <[Hair Style]> and <[Hair Length]> and <[Hair Color Types]>, the last of which also picks one or more random <[Hair Color]>
 ________________________________________
 
 When you write a prompt with randomized Umi Tags, it will substitute keywords for each tag you have picked. For example, this prompt...
+
 `SFW, 1girl, solo focus, full body, __Art Styles__, <[Camera Angle]>, <[Emotions]>, <[Pose][--Location]>, <[Location][--Pose]>, <[Torso][--Sexywear]>, <[Waist][--Sexywear]>, <[Age][Female][Adult]>, <[RandHair]>`
- COULD spit out...
+
+It COULD spit out...
+ 
 `SFW, 1girl, solo focus, full body, Boujee aesthetic, Portrait, No Crop, Looking At Viewer, Excited, Open mouth, Dancing, Infirmary, Camisole with open front, Bloomers, 1Girl, Teenager, Mature Female, Big Hair, Braided Bun, Multicolored Hair, Brown Hair, Orange Hair`
+
 Or...
+
 `SFW, 1girl, solo focus, full body, Gyaru aesthetic, POV, No Crop, Looking At Viewer, Excited, Open mouth, Butterfly Pose, Tunnel, Revealing Aprons, Deer Tail, 1Girl, Adult Woman, Mature, Medium Hair, Double Bun, Split-color Hair, Purple Hair, Pink Hair`
 
 By using <[Tags]>, you can add a degree of randomization that will vary up your prompts in interesting ways. This guide is all about teaching you how to master this power.
+
 ![enter image description here](https://i.imgur.com/eGKgSTE.png)
+
 There are a lot of ways I could cover the <[Tags]> for Umi AI. I think the simplest way will be to start by linking you to the YAML Tags List. This is a master file that will be updated whenever the Github itself gets updated.
 
 > **[Yaml Tags List.](https://raw.githubusercontent.com/Klokinator/UnivAICharGen/master/wildcards/Yaml%20Tags.txt)**
 
 This list will be much more useful once Autocompleted Tags are in Umi, and they will be soon. Perhaps by the time you read this guide, they'll have been in for days, weeks, or even months. With an Autocompleted Tag, you'll be able to quickly string together tags that usually appear together.
+
 For now, let's list off the 'types' of tags that appear in the file above. Listing every single tag and describing it would take forever, and it will be outdated sooner rather than later, as I continue to add content into Umi.
 
 First we have the Gender and Rating category. This is largely a meta category that stretches across many different types of tags. It's a bit of a catch-all.
@@ -81,7 +101,7 @@ Speaking of which.
  - Exposed Lower
  - Visible Belly
 ```
-These tags describe different states clothing can be in. Most useful for excluding states you don't want to see. Maybe you want clothing that exposes the navel, but the boobs are visible? Try <[Fullbody][Exposed Belly][--Exposed Upper]>
+These tags describe different states clothing can be in. Most useful for excluding states you don't want to see. Maybe you want clothing that exposes the navel, but the boobs are visible? Try `<[Fullbody][Exposed Belly][--Exposed Upper]>`
 Will you get a result? I don't know! Maybe! (Autocomplete will make this much simpler to find out)
 ```
  - Meta (Only include this tag to ensure you don't accidentally pick some Preset with one of the tags below. Maybe a Preset that has the Location tag? Could happen)
@@ -94,12 +114,19 @@ Will you get a result? I don't know! Maybe! (Autocomplete will make this much si
  - Location (Picks a random location for the scene)
 ```
 These tags are all related to [Meta.yaml](https://github.com/Klokinator/UnivAICharGen/blob/master/wildcards/Meta.yaml). Note that there are some Locations that include Poses. Because of this, you often want to do either:
+
 `<[Location]>`
+
 OR
+
 `<[Location][--Pose]>, <[Pose][--Location]>`
+
 The former will pick something like:
+
 `{Against|beside} Chain-link Fence In Alley`
+
 The latter will give you:
+
 `Arms Up, {Standing|kneeling|leaning|squatting|crossed Legs|on Knees},` AND `Classroom`
 
 Next, we have the Body Attribute Tags. These almost all refer to Body.yaml but there may be overlap with Presets.yaml
