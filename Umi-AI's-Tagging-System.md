@@ -100,8 +100,10 @@ Speaking of which.
 These tags describe different states clothing can be in. Most useful for excluding states you don't want to see. Maybe you want clothing that exposes the navel, but the boobs aren't visible? Try `<[Fullbody][Exposed Belly][--Exposed Upper]>`
 Will you get a result? I don't know! Maybe! (Autocomplete will make this much simpler to find out)
 </details>
+...
 The following tags are all related to [Meta.yaml](https://github.com/Klokinator/UnivAICharGen/blob/master/wildcards/Meta.yaml).
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
+
  - Meta (Only include this tag to ensure you don't accidentally pick some Preset with one of the tags below. Maybe a Preset that has the Location tag? Could happen)
  - Camera Angle (Assigns a random camera angle, like POV, Cowboy Shot, Full Body, etc))
  - Emotions (Gives a random emotion, like being happy, sad, etc.)
@@ -149,8 +151,10 @@ Next, we have the Body Attribute Tags. These almost all refer to Body.yaml but t
 Note: The tag <[RandHair]> can be substituted for all the Hair tags listed above. It will automatically pick a random hair style, length, and color type. Also expect me to add more shorthand tags like RandHair in the future.
 </details>
 ...
+
 Next we have the Formality tags. There is a good bit of overlap here with the Ratings tags for SFW/NSFW. I need to do a lot of work to clean it all up.
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
+
  - Daywear (Sundresses, things you're wear in the summer)
  - Eveningwear (Sexy clothing for a night on the town, like cocktail dresses)
  - Nightwear (Negligees, lingerie, bedroomwear)
@@ -172,6 +176,8 @@ Next we have the Formality tags. There is a good bit of overlap here with the Ra
  - Winterwear (Coats, jackets, parkas, other heavy clothing items.)
 Note that clothing tags are VERY work in progress. I have a lot of tasks I need to do to clean them up.
 </details>
+...
+
 This next section is very important. This is the TRUE core of the clothing tags system. I devised this to allow for true Character Creation using slots on the body. Every body slot I could think of should be represented like you would see in a MMO character creator.
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
  - Fullbody (This tag is for fullbody OUTFITS. Fireman Uniform, Clown Costume, Maid Outfit, etc. This one does not mix well with the Torso or Waist slots.)
@@ -206,3 +212,4 @@ This next section is very important. This is the TRUE core of the clothing tags 
  - Feet (Shoes, boots, high heels, and so on)
 The 'slot' section is the Core of Umi's clothing randomization. Pick a slot, maybe add a gender modifier, or a material type, or choose SFW/NSFW, and let the magic happen.
 </details>
+...
