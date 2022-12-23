@@ -16,7 +16,9 @@ What Umi AI can now do is create randomizable Tags which choose random Keywords,
 
 The above prompt is, essentially, the <[RandGirl]> prompt I currently have baked into Umi AI. It is the sort of thing you can do now which you could not do prior to v0.3 and is what today's post is all about.
 
-________________________________
+------------
+
+
 Here are what those tags mean, in order of appearance:
 <details><summary>**------CLICK TO EXPAND THIS SPOILER!------**</summary>
 `__Art Styles__` = This is a legacy Wildcard which will eventually be converted to a YAML prompt, at which point you will call it with <[Art Styles]> instead. For now though, it inserts a random Art Style into the final prompt.
@@ -37,7 +39,9 @@ Here are what those tags mean, in order of appearance:
 
 `<[RandHair]>` = This is actually a shortcut tag that assigns the random parameters of <[Hair Style]> and <[Hair Length]> and <[Hair Color Types]>, the last of which also picks one or more random <[Hair Color]>
 </details>
-________________________________________
+
+------------
+
 
 When you write a prompt with randomized Umi Tags, it will substitute keywords for each tag you have picked. For example, this prompt...
 
@@ -107,7 +111,10 @@ Speaking of which.
 These tags describe different states clothing can be in. Most useful for excluding states you don't want to see. Maybe you want clothing that exposes the navel, but the boobs aren't visible? Try `<[Fullbody][Exposed Belly][--Exposed Upper]>`
 Will you get a result? I don't know! Maybe! (Autocomplete will make this much simpler to find out)
 </details>
-________________________________________
+
+------------
+
+
 The following tags are all related to [Meta.yaml](https://github.com/Klokinator/UnivAICharGen/blob/master/wildcards/Meta.yaml).
 <details><summary>**------CLICK TO EXPAND THIS SPOILER!------**</summary>
 ```python
@@ -136,7 +143,10 @@ The latter will give you:
 
 `Arms Up, {Standing|kneeling|leaning|squatting|crossed Legs|on Knees},` AND `Classroom`
 </details>
-________________________________________
+
+------------
+
+
 Next, we have the Body Attribute Tags. These almost all refer to Body.yaml but there may be overlap with Presets.yaml
 <details><summary>**------CLICK TO EXPAND THIS SPOILER!------**</summary>
 ```python
@@ -165,7 +175,10 @@ Next, we have the Body Attribute Tags. These almost all refer to Body.yaml but t
 ```
 Note: The tag <[RandHair]> can be substituted for all the Hair tags listed above. It will automatically pick a random hair style, length, and color type. Also expect me to add more shorthand tags like RandHair in the future.
 </details>
-________________________________________
+
+------------
+
+
 Next we have the Formality tags. There is a good bit of overlap here with the Ratings tags for SFW/NSFW. I need to do a lot of work to clean it all up.
 <details><summary>**------CLICK TO EXPAND THIS SPOILER!------**</summary>
 ```python
@@ -191,7 +204,10 @@ Next we have the Formality tags. There is a good bit of overlap here with the Ra
 ```
 Note that clothing tags are VERY work in progress. I have a lot of tasks I need to do to clean them up.
 </details>
-________________________________________
+
+------------
+
+
 This next section is very important. This is the TRUE core of the clothing tags system. I devised this to allow for true Character Creation using slots on the body. Every body slot I could think of should be represented like you would see in a MMO character creator.
 <details><summary>**------CLICK TO EXPAND THIS SPOILER!------**</summary>
 ```python
@@ -228,4 +244,6 @@ This next section is very important. This is the TRUE core of the clothing tags 
 ```
 The 'slot' section is the Core of Umi's clothing randomization. Pick a slot, maybe add a gender modifier, or a material type, or choose SFW/NSFW, and let the magic happen.
 </details>
-________________________________________
+
+------------
+
