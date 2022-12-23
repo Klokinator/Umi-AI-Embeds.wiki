@@ -37,7 +37,7 @@ Here are what those tags mean, in order of appearance:
 
 - `<[RandHair]>` = This is actually a shortcut tag that assigns the random parameters of <[Hair Style]> and <[Hair Length]> and <[Hair Color Types]>, the last of which also picks one or more random <[Hair Color]>
 </details>
-...
+...................................
 
 When you write a prompt with randomized Umi Tags, it will substitute keywords for each tag you have picked. For example, this prompt...
 `SFW, 1girl, solo focus, full body, __Art Styles__, <[Camera Angle]>, <[Emotions]>, <[Pose][--Location]>, <[Location][--Pose]>, <[Torso][--Sexywear]>, <[Waist][--Sexywear]>, <[Age][Female][Adult]>, <[RandHair]>`
@@ -57,7 +57,8 @@ There are a lot of ways I could cover the <[Tags]> for Umi AI. I think the simpl
 This list will be much more useful once Autocompleted Tags are in Umi, and they will be soon. Perhaps by the time you read this guide, they'll have been in for days, weeks, or even months. With an Autocompleted Tag, you'll be able to quickly string together tags that usually appear together.
 
 For now, let's list off the 'types' of tags that appear in the file above. Listing every single tag and describing it would take forever, and it will be outdated sooner rather than later, as I continue to add content into Umi.
-...
+
+...................................
 
 First we have the Gender and Rating categories. These are largely meta categories that stretch across many different types of tags.
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
@@ -130,7 +131,7 @@ These tags describe different states clothing can be in. Most useful for excludi
 
 Will you get a result? I don't know! Maybe! (Autocomplete will make this much simpler to find out)
 </details>
-...
+...................................
 
 The following tags are all related to [Meta.yaml](https://github.com/Klokinator/UnivAICharGen/blob/master/wildcards/Meta.yaml).
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
@@ -167,7 +168,7 @@ The latter will give you:
 
 `Arms Up, {Standing|kneeling|leaning|squatting|crossed Legs|on Knees},` AND `Classroom`
 </details>
-...
+...................................
 
 Next, we have the Body Attribute Tags. These almost all refer to Body.yaml but there may be overlap with Presets.yaml
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
@@ -218,7 +219,7 @@ Next, we have the Body Attribute Tags. These almost all refer to Body.yaml but t
 
 Note: The tag <[RandHair]> can be substituted for all the Hair tags listed above. It will automatically pick a random hair style, length, and color type. Also expect me to add more shorthand tags like RandHair in the future.
 </details>
-...
+...................................
 
 Next we have the Formality tags. There is a good bit of overlap here with the Ratings tags for SFW/NSFW. I need to do a lot of work to clean it all up.
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
@@ -263,7 +264,7 @@ Next we have the Formality tags. There is a good bit of overlap here with the Ra
 
 Note that clothing tags are VERY work in progress. I have a lot of tasks I need to do to clean them up.
 </details>
-...
+...................................
 
 This next section is very important. This is the TRUE core of the clothing tags system. I devised this to allow for true Character Creation using slots on the body. Every body slot I could think of should be represented like you would see in a MMO character creator.
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
@@ -330,4 +331,4 @@ This next section is very important. This is the TRUE core of the clothing tags 
 
 The 'slot' section is the Core of Umi's clothing randomization. Pick a slot, maybe add a gender modifier, or a material type, or choose SFW/NSFW, and let the magic happen.
 </details>
-...
+...................................
