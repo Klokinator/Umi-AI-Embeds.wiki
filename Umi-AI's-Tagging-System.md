@@ -18,7 +18,7 @@ The above prompt is, essentially, the <[RandGirl]> prompt I currently have baked
 ------------
 
 Here are what those tags mean, in order of appearance:
-<details><summary>**------CLICK TO EXPAND THIS SPOILER!------**</summary>
+<details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
 `__Art Styles__` = This is a legacy Wildcard which will eventually be converted to a YAML prompt, at which point you will call it with <[Art Styles]> instead. For now though, it inserts a random Art Style into the final prompt.
 
 `<[Camera Angle]>` = This picks a random Keyword with the Camera Angles Tag assigned to it. You might get Full Body, Portrait, Cowboy Shot, and so on.
@@ -65,7 +65,7 @@ For now, let's list off the 'types' of tags that appear in the file above. Listi
 ------------
 
 First we have the Gender and Rating categories. These are largely meta categories that stretch across many different types of tags.
-<details><summary>**------CLICK TO EXPAND THIS SPOILER!------**</summary>
+<details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
 First, the five genders. These tags apply to Clothing Types, to Sex Prompts, and to anything that might be gendered. Unisex through Male are generally for clothing, while Futanari/Femboy are more for body types, or specific presets. Note that for the last two, there are many more prompts to come but at the moment, they are rarely used.
 ```python
  - Unisex (Clothing with this tag can be for men or women.)
@@ -110,7 +110,7 @@ Will you get a result? I don't know! Maybe! (Autocomplete will make this much si
 ------------
 
 The following tags are all related to [Meta.yaml](https://github.com/Klokinator/UnivAICharGen/blob/master/wildcards/Meta.yaml).
-<details><summary>**------CLICK TO EXPAND THIS SPOILER!------**</summary>
+<details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
 ```python
  - Meta (Only include this tag to ensure you don't accidentally pick some Preset with one of the tags below. Maybe a Preset that has the Location tag? Could happen)
  - Camera Angle (Assigns a random camera angle, like POV, Cowboy Shot, Full Body, etc))
@@ -140,7 +140,7 @@ The latter will give you:
 ------------
 
 Next, we have the Body Attribute Tags. These almost all refer to Body.yaml but there may be overlap with Presets.yaml
-<details><summary>**------CLICK TO EXPAND THIS SPOILER!------**</summary>
+<details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
 ```python
  - Body Attribute (Add this to ensure you're picking an attribute for the character))
  - Age (Using only this sets a random age for the character. If you do not specify a gender, like [Male], it will be a random gender.)
@@ -170,7 +170,7 @@ Note: The tag <[RandHair]> can be substituted for all the Hair tags listed above
 ------------
 
 Next we have the Formality tags. There is a good bit of overlap here with the Ratings tags for SFW/NSFW. I need to do a lot of work to clean it all up.
-<details><summary>**------CLICK TO EXPAND THIS SPOILER!------**</summary>
+<details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
 ```python
  - Daywear (Sundresses, things you're wear in the summer)
  - Eveningwear (Sexy clothing for a night on the town, like cocktail dresses)
@@ -197,7 +197,7 @@ Note that clothing tags are VERY work in progress. I have a lot of tasks I need 
 ------------
 
 This next section is very important. This is the TRUE core of the clothing tags system. I devised this to allow for true Character Creation using slots on the body. Every body slot I could think of should be represented like you would see in a MMO character creator.
-<details><summary>**------CLICK TO EXPAND THIS SPOILER!------**</summary>
+<details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
 ```python
  - Fullbody (This tag is for fullbody OUTFITS. Fireman Uniform, Clown Costume, Maid Outfit, etc. This one does not mix well with the Torso or Waist slots.)
  - Halo (This is the 'above the head' slot, which afaik, is only for angel halos. Just do <[Halo]> if you want an angel halo on your character. More styles will come in the future.)
