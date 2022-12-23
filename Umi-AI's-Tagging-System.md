@@ -17,25 +17,19 @@ What Umi AI can now do is create randomizable Tags which choose random Keywords,
 The above prompt is, essentially, the <[RandGirl]> prompt I currently have baked into Umi AI. It is the sort of thing you can do now which you could not do prior to v0.3 and is what today's post is all about.
 
 Here are what those tags mean, in order of appearance:
-<details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
-
-- `__Art Styles__` = This is a legacy Wildcard which will eventually be converted to a YAML prompt, at which point you will call it with <[Art Styles]> instead. For now though, it inserts a random Art Style into the final prompt.
-
-- `<[Camera Angle]>` = This picks a random Keyword with the Camera Angles Tag assigned to it. You might get Full Body, Portrait, Cowboy Shot, and so on.
-
-- `<[Emotions]>` = This gives a character a random emotion. These can be positive, neutral, or negative, like a happy smile, a pensive expression, or sadness/anger.
-
-- `<[Pose][--Location]>` = This gives the character a random pose. Its going to be either a 'specific' pose like a 'Jojo Pose' or a 'Cat Paw' pose, or it will be a mixture of arm and leg positioning, such as 'On Knees' and 'Arms Crossed.' Note that this tag excludes Locations for a reason I'll get into later.
-
-- `<[Location][--Pose]>` = This puts the character inside a randomized location. For example, a Castle, a Courtyard, the Big City, New York, a Farm, and so on. Note that this tag excludes Poses for a reason I'll get into later.
-
-- `<[Torso][--Sexywear]>` = This gives the character one random piece of clothing on their Torso. This could be a shirt, a blouse, a sweater, a bra, whatever. This is a SFW RandGirl prompt, so it excludes 'Sexywear' like Lingerie or fetish outfits.
-
-- `<[Waist][--Sexywear][--Tails]>` = This gives the character one random piece of clothing on their Waist. This could be a pair of shorts, pants, a skirt, panties, whatever. This is a SFW RandGirl prompt, so it excludes 'Sexywear' like Lingerie or fetish outfits. I also excluded Tails because you tend to get those annoyingly often. I might change how they work in a future update.
-
-- `<[Age][Female][Adult]>` = This gives the character physical parameters befitting a certain age. In this case, I've set it to the middle option, adult. Note that AI is VERY biased, so even though there are three options (Young, Adult, and Old) you mostly only get either lolis with Young, or young women with Adult. Even when using the Old tag you don't tend to get old women, and that's a shame.
-
-- `<[RandHair]>` = This is actually a shortcut tag that assigns the random parameters of <[Hair Style]> and <[Hair Length]> and <[Hair Color Types]>, the last of which also picks one or more random <[Hair Color]>
+<details>
+ <summary>CLICK TO EXPAND THIS SPOILER!</summary>
+ <ul>
+ <li><code>__Art Styles__</code> = This is a legacy Wildcard which will eventually be converted to a YAML prompt, at which point you will call it with `<[Art Styles]>` instead. For now though, it inserts a random Art Style into the final prompt.</li>
+ <li><code><[Camera Angle]></code> = This picks a random Keyword with the Camera Angles Tag assigned to it. You might get Full Body, Portrait, Cowboy Shot, and so on.</li>
+ <li><code><[Emotions]></code> = This gives a character a random emotion. These can be positive, neutral, or negative, like a happy smile, a pensive expression, or sadness/anger.</li>
+ <li><code><[Pose][--Location]></code> = This gives the character a random pose. Its going to be either a 'specific' pose like a 'Jojo Pose' or a 'Cat Paw' pose, or it will be a mixture of arm and leg positioning, such as 'On Knees' and 'Arms Crossed.' Note that this tag excludes Locations for a reason I'll get into later.</li>
+ <li><code><[Location][--Pose]></code> = This puts the character inside a randomized location. For example, a Castle, a Courtyard, the Big City, New York, a Farm, and so on. Note that this tag excludes Poses for a reason I'll get into later.<</li>
+ <li><code><[Torso][--Sexywear]></code> = This gives the character one random piece of clothing on their Torso. This could be a shirt, a blouse, a sweater, a bra, whatever. This is a SFW RandGirl prompt, so it excludes 'Sexywear' like Lingerie or fetish outfits.</li>
+ <li><code><[Waist][--Sexywear][--Tails]></code> = This gives the character one random piece of clothing on their Waist. This could be a pair of shorts, pants, a skirt, panties, whatever. This is a SFW RandGirl prompt, so it excludes 'Sexywear' like Lingerie or fetish outfits. I also excluded Tails because you tend to get those annoyingly often. I might change how they work in a future update.</li>
+ <li><code><[Age][Female][Adult]></code> = This gives the character physical parameters befitting a certain age. In this case, I've set it to the middle option, adult. Note that AI is VERY biased, so even though there are three options (Young, Adult, and Old) you mostly only get either lolis with Young, or young women with Adult. Even when using the Old tag you don't tend to get old women, and that's a shame.</li>
+ <li><code><[RandHair]></code> = This is actually a shortcut tag that assigns the random parameters of `<[Hair Style]>`, `<[Hair Length]>`, and `<[Hair Color Types]>`, the last of which also picks one or more random `<[Hair Color]>`</li>
+ </ul>
 </details>
 ...................................
 
