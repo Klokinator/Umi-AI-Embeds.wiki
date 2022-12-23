@@ -15,27 +15,20 @@ What Umi AI can now do is create randomizable Tags which choose random Keywords,
 `SFW, 1girl, solo focus, full body, __Art Styles__, <[Camera Angle]>, <[Emotions]>,  <[Pose][--Locations]>, <[Location][--Pose]>, <[Torso][--Sexywear][--Tails]>, <[Waist][--Sexywear]>, <[Age][Female][Adult]>, <[RandHair]>`
 
 The above prompt is, essentially, the <[RandGirl]> prompt I currently have baked into Umi AI. It is the sort of thing you can do now which you could not do prior to v0.3 and is what today's post is all about.
+
 ------------
 
 Here are what those tags mean, in order of appearance:
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
-`__Art Styles__` = This is a legacy Wildcard which will eventually be converted to a YAML prompt, at which point you will call it with <[Art Styles]> instead. For now though, it inserts a random Art Style into the final prompt.
-
-`<[Camera Angle]>` = This picks a random Keyword with the Camera Angles Tag assigned to it. You might get Full Body, Portrait, Cowboy Shot, and so on.
-
-`<[Emotions]>` = This gives a character a random emotion. These can be positive, neutral, or negative, like a happy smile, a pensive expression, or sadness/anger.
-
-`<[Pose][--Location]>` = This gives the character a random pose. Its going to be either a 'specific' pose like a 'Jojo Pose' or a 'Cat Paw' pose, or it will be a mixture of arm and leg positioning, such as 'On Knees' and 'Arms Crossed.' Note that this tag excludes Locations for a reason I'll get into later.
-
-`<[Location][--Pose]>` = This puts the character inside a randomized location. For example, a Castle, a Courtyard, the Big City, New York, a Farm, and so on. Note that this tag excludes Poses for a reason I'll get into later.
-
-`<[Torso][--Sexywear]>` = This gives the character one random piece of clothing on their Torso. This could be a shirt, a blouse, a sweater, a bra, whatever. This is a SFW RandGirl prompt, so it excludes 'Sexywear' like Lingerie or fetish outfits.
-
-`<[Waist][--Sexywear][--Tails]>` = This gives the character one random piece of clothing on their Waist. This could be a pair of shorts, pants, a skirt, panties, whatever. This is a SFW RandGirl prompt, so it excludes 'Sexywear' like Lingerie or fetish outfits. I also excluded Tails because you tend to get those annoyingly often. I might change how they work in a future update.
-
-`<[Age][Female][Adult]>` = This gives the character physical parameters befitting a certain age. In this case, I've set it to the middle option, adult. Note that AI is VERY biased, so even though there are three options (Young, Adult, and Old) you mostly only get either lolis with Young, or young women with Adult. Even when using the Old tag you don't tend to get old women, and that's a shame.
-
-`<[RandHair]>` = This is actually a shortcut tag that assigns the random parameters of <[Hair Style]> and <[Hair Length]> and <[Hair Color Types]>, the last of which also picks one or more random <[Hair Color]>
+- `__Art Styles__` = This is a legacy Wildcard which will eventually be converted to a YAML prompt, at which point you will call it with <[Art Styles]> instead. For now though, it inserts a random Art Style into the final prompt.
+- `<[Camera Angle]>` = This picks a random Keyword with the Camera Angles Tag assigned to it. You might get Full Body, Portrait, Cowboy Shot, and so on.
+- `<[Emotions]>` = This gives a character a random emotion. These can be positive, neutral, or negative, like a happy smile, a pensive expression, or sadness/anger.
+- `<[Pose][--Location]>` = This gives the character a random pose. Its going to be either a 'specific' pose like a 'Jojo Pose' or a 'Cat Paw' pose, or it will be a mixture of arm and leg positioning, such as 'On Knees' and 'Arms Crossed.' Note that this tag excludes Locations for a reason I'll get into later.
+- `<[Location][--Pose]>` = This puts the character inside a randomized location. For example, a Castle, a Courtyard, the Big City, New York, a Farm, and so on. Note that this tag excludes Poses for a reason I'll get into later.
+- `<[Torso][--Sexywear]>` = This gives the character one random piece of clothing on their Torso. This could be a shirt, a blouse, a sweater, a bra, whatever. This is a SFW RandGirl prompt, so it excludes 'Sexywear' like Lingerie or fetish outfits.
+- `<[Waist][--Sexywear][--Tails]>` = This gives the character one random piece of clothing on their Waist. This could be a pair of shorts, pants, a skirt, panties, whatever. This is a SFW RandGirl prompt, so it excludes 'Sexywear' like Lingerie or fetish outfits. I also excluded Tails because you tend to get those annoyingly often. I might change how they work in a future update.
+- `<[Age][Female][Adult]>` = This gives the character physical parameters befitting a certain age. In this case, I've set it to the middle option, adult. Note that AI is VERY biased, so even though there are three options (Young, Adult, and Old) you mostly only get either lolis with Young, or young women with Adult. Even when using the Old tag you don't tend to get old women, and that's a shame.
+- `<[RandHair]>` = This is actually a shortcut tag that assigns the random parameters of <[Hair Style]> and <[Hair Length]> and <[Hair Color Types]>, the last of which also picks one or more random <[Hair Color]>
 </details>
 ------------
 
@@ -62,20 +55,21 @@ There are a lot of ways I could cover the <[Tags]> for Umi AI. I think the simpl
 This list will be much more useful once Autocompleted Tags are in Umi, and they will be soon. Perhaps by the time you read this guide, they'll have been in for days, weeks, or even months. With an Autocompleted Tag, you'll be able to quickly string together tags that usually appear together.
 
 For now, let's list off the 'types' of tags that appear in the file above. Listing every single tag and describing it would take forever, and it will be outdated sooner rather than later, as I continue to add content into Umi.
+
 ------------
 
 First we have the Gender and Rating categories. These are largely meta categories that stretch across many different types of tags.
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
 First, the five genders. These tags apply to Clothing Types, to Sex Prompts, and to anything that might be gendered. Unisex through Male are generally for clothing, while Futanari/Femboy are more for body types, or specific presets. Note that for the last two, there are many more prompts to come but at the moment, they are rarely used.
-```
+
  - Unisex (Clothing with this tag can be for men or women.)
  - Female (Traditionally female clothing, like bras and panties and skirts.)
  - Male (Traditionally male clothing. Note that in society, most women can publicly wear men's clothing, but the opposite is often not true. Therefore this tag will have the fewest entries in general.)
  - Futanari (Only used for specific sex prompts that generate female characters with penises)
  - Femboy (Only used for specific sex prompts that generate male characters with feminine traits/appearances)
-```
+
 Next are the Rating tags. They are a bit vague, but as I've described above, each one has a specific purpose. In the future I may consolidate them, or make them apply to more things. Note that there is significant overlap with the Modest, Sexywear, and Fetishwear tags I later came to use.
-```
+
  - Accu-Rating (This tag means that if you generate a SFW or NSFW article of clothing, it will always show a level of skin appropriate for the rating you've chosen. If you use SFW, the clothing will cover the body. If you do NSFW, the opposite will be true.)
  - Random (This tag is one I will probably phase out by deleting any keywords that have it. It generally means that if you generate that Keyword, the clothing style will be all over the place. You might get a dress, or pants, or even a hat. The AI simply doesn't know what that piece of clothing actually is.
  - Streamer (I made this for a friend of mine. If you generate clothing with this tag and use SFW, the clothing will ALWAYS cover up the skin and not be too sus for Youtube.)
@@ -87,9 +81,9 @@ Next are the Rating tags. They are a bit vague, but as I've described above, eac
  - LowNSFW (This is for fullbody articles of clothing. This particular one will cover up most of the body, but the genitals will usually be exposed, such as with Breastless clothing.)
  - MedNSFW (This is for fullbody articles of clothing. This particular one is reserves for fetish outfits that are inherently sexual and leave the body exposed. BDSM outfits are one such example.)
  - HighNSFW (This just means total nudity. Rarely used. Some pieces of clothing will generate with scraps of clothing, but will often just display nothing at all.)
-```
+ 
 Speaking of which.
-```
+
  - Form-Fitting
  - Skintight
  - Transparent
@@ -103,7 +97,6 @@ Speaking of which.
  - Exposed Upper
  - Exposed Lower
  - Visible Belly
-```
 These tags describe different states clothing can be in. Most useful for excluding states you don't want to see. Maybe you want clothing that exposes the navel, but the boobs aren't visible? Try `<[Fullbody][Exposed Belly][--Exposed Upper]>`
 Will you get a result? I don't know! Maybe! (Autocomplete will make this much simpler to find out)
 </details>
@@ -111,7 +104,6 @@ Will you get a result? I don't know! Maybe! (Autocomplete will make this much si
 
 The following tags are all related to [Meta.yaml](https://github.com/Klokinator/UnivAICharGen/blob/master/wildcards/Meta.yaml).
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
-```
  - Meta (Only include this tag to ensure you don't accidentally pick some Preset with one of the tags below. Maybe a Preset that has the Location tag? Could happen)
  - Camera Angle (Assigns a random camera angle, like POV, Cowboy Shot, Full Body, etc))
  - Emotions (Gives a random emotion, like being happy, sad, etc.)
@@ -120,7 +112,6 @@ The following tags are all related to [Meta.yaml](https://github.com/Klokinator/
  - Negative (Use in tandem with <[Emotions]> to make the character lean toward sadness, anger, etc.)
  - Pose (Picks a random pose for the character)
  - Location (Picks a random location for the scene)
-```
 Note that there are some Locations that include Poses. Because of this, you often want to do either:
 
 `<[Location]>`
@@ -141,7 +132,6 @@ The latter will give you:
 
 Next, we have the Body Attribute Tags. These almost all refer to Body.yaml but there may be overlap with Presets.yaml
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
-```
  - Body Attribute (Add this to ensure you're picking an attribute for the character))
  - Age (Using only this sets a random age for the character. If you do not specify a gender, like [Male], it will be a random gender.)
  - Young (Include this with Age to make the character young. Include a gender to lean toward either lolis or shotas.)
@@ -164,14 +154,12 @@ Next, we have the Body Attribute Tags. These almost all refer to Body.yaml but t
  - Average (Average sized)
  - Large (A healthy large size)
  - Giant (Usually a ridiculous size beyond belief, absolutely comical)
-```
 Note: The tag <[RandHair]> can be substituted for all the Hair tags listed above. It will automatically pick a random hair style, length, and color type. Also expect me to add more shorthand tags like RandHair in the future.
 </details>
 ------------
 
 Next we have the Formality tags. There is a good bit of overlap here with the Ratings tags for SFW/NSFW. I need to do a lot of work to clean it all up.
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
-```
  - Daywear (Sundresses, things you're wear in the summer)
  - Eveningwear (Sexy clothing for a night on the town, like cocktail dresses)
  - Nightwear (Negligees, lingerie, bedroomwear)
@@ -191,14 +179,13 @@ Next we have the Formality tags. There is a good bit of overlap here with the Ra
  - Occupation
  - Business 
  - Winterwear (Coats, jackets, parkas, other heavy clothing items.)
-```
 Note that clothing tags are VERY work in progress. I have a lot of tasks I need to do to clean them up.
 </details>
 ------------
 
 This next section is very important. This is the TRUE core of the clothing tags system. I devised this to allow for true Character Creation using slots on the body. Every body slot I could think of should be represented like you would see in a MMO character creator.
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
-``` - Fullbody (This tag is for fullbody OUTFITS. Fireman Uniform, Clown Costume, Maid Outfit, etc. This one does not mix well with the Torso or Waist slots.)
+ - Fullbody (This tag is for fullbody OUTFITS. Fireman Uniform, Clown Costume, Maid Outfit, etc. This one does not mix well with the Torso or Waist slots.)
  - Halo (This is the 'above the head' slot, which afaik, is only for angel halos. Just do <[Halo]> if you want an angel halo on your character. More styles will come in the future.)
  - Head Top (This is for HEADWEAR, much like the Headwear tag itself. Notably though, this is restricted to Animal Ears, Headdresses like for maids, and other things that go atop the hair.)
  - Head Sides (This is for horns. Specifically, demon, bull, etc horns. These are meant to jut out from above the ears.)
@@ -227,7 +214,7 @@ This next section is very important. This is the TRUE core of the clothing tags 
  - Underwear (Panties only. Does not apply to bras; use [Breasts] or [Bras] for those.)
  - Legs (These are for garter belts, longer pants, etc.)
  - Kneepads (Will add these eventually)
- - Feet (Shoes, boots, high heels, and so on)```
+ - Feet (Shoes, boots, high heels, and so on)
 The 'slot' section is the Core of Umi's clothing randomization. Pick a slot, maybe add a gender modifier, or a material type, or choose SFW/NSFW, and let the magic happen.
 </details>
 ------------
