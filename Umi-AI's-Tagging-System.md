@@ -131,6 +131,7 @@ These tags describe different states clothing can be in. Most useful for excludi
 Will you get a result? I don't know! Maybe! (Autocomplete will make this much simpler to find out)
 </details>
 ...
+
 The following tags are all related to [Meta.yaml](https://github.com/Klokinator/UnivAICharGen/blob/master/wildcards/Meta.yaml).
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
 
