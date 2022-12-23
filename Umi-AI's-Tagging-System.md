@@ -30,6 +30,7 @@ Here are what those tags mean, in order of appearance:
 - `<[Age][Female][Adult]>` = This gives the character physical parameters befitting a certain age. In this case, I've set it to the middle option, adult. Note that AI is VERY biased, so even though there are three options (Young, Adult, and Old) you mostly only get either lolis with Young, or young women with Adult. Even when using the Old tag you don't tend to get old women, and that's a shame.
 - `<[RandHair]>` = This is actually a shortcut tag that assigns the random parameters of <[Hair Style]> and <[Hair Length]> and <[Hair Color Types]>, the last of which also picks one or more random <[Hair Color]>
 </details>
+
 ------------
 
 When you write a prompt with randomized Umi Tags, it will substitute keywords for each tag you have picked. For example, this prompt...
