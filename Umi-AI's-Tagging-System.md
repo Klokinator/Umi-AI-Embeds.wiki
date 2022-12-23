@@ -18,6 +18,7 @@ The above prompt is, essentially, the <[RandGirl]> prompt I currently have baked
 
 Here are what those tags mean, in order of appearance:
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
+
 - `__Art Styles__` = This is a legacy Wildcard which will eventually be converted to a YAML prompt, at which point you will call it with <[Art Styles]> instead. For now though, it inserts a random Art Style into the final prompt.
 
 - `<[Camera Angle]>` = This picks a random Keyword with the Camera Angles Tag assigned to it. You might get Full Body, Portrait, Cowboy Shot, and so on.
