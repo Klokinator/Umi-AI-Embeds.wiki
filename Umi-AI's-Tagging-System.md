@@ -68,17 +68,14 @@ First we have the Gender and Rating categories. These are largely meta categorie
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
 First, the five genders. These tags apply to Clothing Types, to Sex Prompts, and to anything that might be gendered. Unisex through Male are generally for clothing, while Futanari/Femboy are more for body types, or specific presets. Note that for the last two, there are many more prompts to come but at the moment, they are rarely used.
 ```
-
  - Unisex (Clothing with this tag can be for men or women.)
  - Female (Traditionally female clothing, like bras and panties and skirts.)
  - Male (Traditionally male clothing. Note that in society, most women can publicly wear men's clothing, but the opposite is often not true. Therefore this tag will have the fewest entries in general.)
  - Futanari (Only used for specific sex prompts that generate female characters with penises)
  - Femboy (Only used for specific sex prompts that generate male characters with feminine traits/appearances)
- 
 ```
 Next are the Rating tags. They are a bit vague, but as I've described above, each one has a specific purpose. In the future I may consolidate them, or make them apply to more things. Note that there is significant overlap with the Modest, Sexywear, and Fetishwear tags I later came to use.
 ```
-
  - Accu-Rating (This tag means that if you generate a SFW or NSFW article of clothing, it will always show a level of skin appropriate for the rating you've chosen. If you use SFW, the clothing will cover the body. If you do NSFW, the opposite will be true.)
  - Random (This tag is one I will probably phase out by deleting any keywords that have it. It generally means that if you generate that Keyword, the clothing style will be all over the place. You might get a dress, or pants, or even a hat. The AI simply doesn't know what that piece of clothing actually is.
  - Streamer (I made this for a friend of mine. If you generate clothing with this tag and use SFW, the clothing will ALWAYS cover up the skin and not be too sus for Youtube.)
@@ -90,11 +87,9 @@ Next are the Rating tags. They are a bit vague, but as I've described above, eac
  - LowNSFW (This is for fullbody articles of clothing. This particular one will cover up most of the body, but the genitals will usually be exposed, such as with Breastless clothing.)
  - MedNSFW (This is for fullbody articles of clothing. This particular one is reserves for fetish outfits that are inherently sexual and leave the body exposed. BDSM outfits are one such example.)
  - HighNSFW (This just means total nudity. Rarely used. Some pieces of clothing will generate with scraps of clothing, but will often just display nothing at all.)
- 
 ```
 Speaking of which.
 ```
-
  - Form-Fitting
  - Skintight
  - Transparent
@@ -108,7 +103,6 @@ Speaking of which.
  - Exposed Upper
  - Exposed Lower
  - Visible Belly
- 
 ```
 These tags describe different states clothing can be in. Most useful for excluding states you don't want to see. Maybe you want clothing that exposes the navel, but the boobs aren't visible? Try `<[Fullbody][Exposed Belly][--Exposed Upper]>`
 Will you get a result? I don't know! Maybe! (Autocomplete will make this much simpler to find out)
@@ -118,7 +112,6 @@ Will you get a result? I don't know! Maybe! (Autocomplete will make this much si
 The following tags are all related to [Meta.yaml](https://github.com/Klokinator/UnivAICharGen/blob/master/wildcards/Meta.yaml).
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
 ```
-
  - Meta (Only include this tag to ensure you don't accidentally pick some Preset with one of the tags below. Maybe a Preset that has the Location tag? Could happen)
  - Camera Angle (Assigns a random camera angle, like POV, Cowboy Shot, Full Body, etc))
  - Emotions (Gives a random emotion, like being happy, sad, etc.)
@@ -127,7 +120,6 @@ The following tags are all related to [Meta.yaml](https://github.com/Klokinator/
  - Negative (Use in tandem with <[Emotions]> to make the character lean toward sadness, anger, etc.)
  - Pose (Picks a random pose for the character)
  - Location (Picks a random location for the scene)
- 
 ```
 Note that there are some Locations that include Poses. Because of this, you often want to do either:
 
@@ -150,7 +142,6 @@ The latter will give you:
 Next, we have the Body Attribute Tags. These almost all refer to Body.yaml but there may be overlap with Presets.yaml
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
 ```
-
  - Body Attribute (Add this to ensure you're picking an attribute for the character))
  - Age (Using only this sets a random age for the character. If you do not specify a gender, like [Male], it will be a random gender.)
  - Young (Include this with Age to make the character young. Include a gender to lean toward either lolis or shotas.)
@@ -173,7 +164,6 @@ Next, we have the Body Attribute Tags. These almost all refer to Body.yaml but t
  - Average (Average sized)
  - Large (A healthy large size)
  - Giant (Usually a ridiculous size beyond belief, absolutely comical)
- 
 ```
 Note: The tag <[RandHair]> can be substituted for all the Hair tags listed above. It will automatically pick a random hair style, length, and color type. Also expect me to add more shorthand tags like RandHair in the future.
 </details>
@@ -182,7 +172,6 @@ Note: The tag <[RandHair]> can be substituted for all the Hair tags listed above
 Next we have the Formality tags. There is a good bit of overlap here with the Ratings tags for SFW/NSFW. I need to do a lot of work to clean it all up.
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
 ```
-
  - Daywear (Sundresses, things you're wear in the summer)
  - Eveningwear (Sexy clothing for a night on the town, like cocktail dresses)
  - Nightwear (Negligees, lingerie, bedroomwear)
@@ -202,7 +191,6 @@ Next we have the Formality tags. There is a good bit of overlap here with the Ra
  - Occupation
  - Business 
  - Winterwear (Coats, jackets, parkas, other heavy clothing items.)
- 
 ```
 Note that clothing tags are VERY work in progress. I have a lot of tasks I need to do to clean them up.
 </details>
@@ -210,9 +198,7 @@ Note that clothing tags are VERY work in progress. I have a lot of tasks I need 
 
 This next section is very important. This is the TRUE core of the clothing tags system. I devised this to allow for true Character Creation using slots on the body. Every body slot I could think of should be represented like you would see in a MMO character creator.
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
-```
-
- - Fullbody (This tag is for fullbody OUTFITS. Fireman Uniform, Clown Costume, Maid Outfit, etc. This one does not mix well with the Torso or Waist slots.)
+``` - Fullbody (This tag is for fullbody OUTFITS. Fireman Uniform, Clown Costume, Maid Outfit, etc. This one does not mix well with the Torso or Waist slots.)
  - Halo (This is the 'above the head' slot, which afaik, is only for angel halos. Just do <[Halo]> if you want an angel halo on your character. More styles will come in the future.)
  - Head Top (This is for HEADWEAR, much like the Headwear tag itself. Notably though, this is restricted to Animal Ears, Headdresses like for maids, and other things that go atop the hair.)
  - Head Sides (This is for horns. Specifically, demon, bull, etc horns. These are meant to jut out from above the ears.)
@@ -241,9 +227,7 @@ This next section is very important. This is the TRUE core of the clothing tags 
  - Underwear (Panties only. Does not apply to bras; use [Breasts] or [Bras] for those.)
  - Legs (These are for garter belts, longer pants, etc.)
  - Kneepads (Will add these eventually)
- - Feet (Shoes, boots, high heels, and so on)
- 
-```
+ - Feet (Shoes, boots, high heels, and so on)```
 The 'slot' section is the Core of Umi's clothing randomization. Pick a slot, maybe add a gender modifier, or a material type, or choose SFW/NSFW, and let the magic happen.
 </details>
 ------------
