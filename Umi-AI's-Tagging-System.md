@@ -165,3 +165,9 @@ Here are a list of commonly recommended presets I give out to newbies. Just past
 Some of them are NSFW, so specify --NSFW if that bothers you. These are mainly nude Nymphs and the like
 
 </details>
+
+# THIS GUIDE IS A WORK IN PROGRESS.
+
+More coming soon. Join the Discord if you want to learn more!
+
+https://discord.gg/UmiAI
