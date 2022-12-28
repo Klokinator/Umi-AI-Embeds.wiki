@@ -1,8 +1,11 @@
+
 ![Umi Prompting Guide](https://i.imgur.com/WZNSiEP.png)
 
 As of Update 0.3, Umi AI now has a tagging system that allows the user to prompt piecemeal-style random characters, settings, and scenes. These tags might seem overwhelming to get into, but once you understand them, you won't be able to live without them. In future updates, the tags will become much more versatile and more filled out. This will lead to fantastic results for randomized prompt connoisseurs.
 
 But first, let's start by defining some terms.
+
+## Defining Terms
 
 When you type in words to form a prompt, I will be referring to those as Prompt Keywords, or, just Keywords. An example of Keywords would be:
 
@@ -36,14 +39,12 @@ Here are what those tags mean, in order of appearance:
 - `<[Age][Female][Adult]>` = This gives the character physical parameters befitting a certain age. In this case, I've set it to the middle option, adult. Note that AI is VERY biased, so even though there are three options (Young, Adult, and Old) you mostly only get either lolis with Young, or young women with Adult. Even when using the Old tag you don't tend to get old women, and that's a shame.
 
 - `<[RandHair]>` = This is actually a shortcut tag that assigns the random parameters of <[Hair Style]> and <[Hair Length]> and <[Hair Color Types]>, the last of which also picks one or more random <[Hair Color]>
-</details>
-...................................
 
 When you write a prompt with randomized Umi Tags, it will substitute keywords for each tag you have picked. For example, this prompt...
 
 `SFW, 1girl, solo focus, full body, __Art Styles__, <[Camera Angle]>, <[Emotions]>, <[Pose][--Location]>, <[Location][--Pose]>, <[Torso][--Sexywear]>, <[Waist][--Sexywear]>, <[Age][Female][Adult]>, <[RandHair]>`
 
-It COULD spit out...
+COULD spit out...
 
 `SFW, 1girl, solo focus, full body, Boujee aesthetic, Portrait, No Crop, Looking At Viewer, Excited, Open mouth, Dancing, Infirmary, Camisole with open front, Bloomers, 1Girl, Teenager, Mature Female, Big Hair, Braided Bun, Multicolored Hair, Brown Hair, Orange Hair`
 
@@ -51,289 +52,112 @@ Or...
 
 `SFW, 1girl, solo focus, full body, Gyaru aesthetic, POV, No Crop, Looking At Viewer, Excited, Open mouth, Butterfly Pose, Tunnel, Revealing Aprons, Deer Tail, 1Girl, Adult Woman, Mature, Medium Hair, Double Bun, Split-color Hair, Purple Hair, Pink Hair`
 
+</details>
+...................................
+
+There are many ways to format tags. If you have used the Wildcards extension, you should know that Umi AI has ALL of Wildcard's functionality and supports all the same commands. Additionally, Umi AI supports these commands for fine-tuning of prompts:
+
+<details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
+
+`<[Preset]>` = A basic Tag that will load a random Preset from Umi AI's files.
+
+`<[preset][female][species][sfw]>` = Chained Tags that will narrow down to a specific component you want to load. 
+
+`<[preset][--female][sfw][species]>` = Chained Tags again, but notice how female is [--female] now. The -- prefix EXCLUDES a tag. Useful if you want a broad set of randomization but you don't want a certain thing to appear.
+
+Other examples might include:
+
+`<[preset][sex prompt][--futanari]>` = Maybe you want to see some spicy sex prompts but you don't want Futas showing up? Exclude them!
+
+`<[female][nsfw][--sex prompt]>` = Want some female NSFW stuff but don't want explicitly a sex prompt? This might load something up your alley!
+
+But you can also add multi-option selections. Let's say you want to randomize the type of 'material' a clothing piece is.
+
+`<[upper body][cloth|lace][bra]>` = this will choose a random bra that will EITHER be made of cloth, or of lace. By using the [Tag|Tag] separator, you can make the engine pick one of X things.
+
+Hell, you can even do:
+
+`<[upper body][cloth|lace|frills|nylon][bra]>` = Here the system would pick a bra that is either cloth, lace, nylon, or one that has frills.
+
+These can get really advanced., and I've only scratched the surface. If you want to do more creative things, join the Umi AI Discord and ask for help in the Tag Questions channel.
+
+# https://discord.gg/UmiAI
+
+</details>
+
 By using <[Tags]>, you can add a degree of randomization that will vary up your prompts in interesting ways. This guide is all about teaching you how to master this power.
 
-![enter image description here](https://i.imgur.com/eGKgSTE.png)
+![enter image description here](https://i.imgur.com/52zItrH.png)
 
-There are a lot of ways I could cover the <[Tags]> for Umi AI. I think the simplest way will be to start by linking you to the YAML Tags List. This is a master file that will be updated whenever the Github itself gets updated.
+In addition to Umi AI, you absolutely should install the extension known as WebUI Tagcomplete, by DominikDoom. The extension will not only allow you to preview Umi's tags as you type, but generic Danbooru tags, too.
+
+# [WebUI Tagcomplete Download.](https://github.com/DominikDoom/a1111-sd-webui-tagcomplete)
+
+Just paste this Git URL into the WebUI extensions tab to install it:
+
+`https://github.com/DominikDoom/a1111-sd-webui-tagcomplete.git`
+
+Note that, like me, you might find the Danbooru Tag autocompletions to be a bit annoying. Danbooru tags aren't really all that reliable in my opinion, and I hate them popping up for every single word I type, so I disable them. If you want to disable them too, then after you install WebUI, just go into the Settings tab and make sure your settings look like this, with the top dropdown set to 'None':
+
+![enter image description here](https://i.imgur.com/XXKQaai.png)
+
+With Tagcomplete installed, we are ready to begin writing truly dynamic prompts in Umi AI.
+
+![enter image description here](https://i.imgur.com/wjlbCOz.png)
+
+There are a lot of ways I could cover how to write <[Tags]> for Umi AI. I think the simplest way will be to start by linking you to the YAML Tags List. This is a master file that will be updated whenever the Github itself gets updated.
 
 # [Yaml Tags List.](https://github.com/Klokinator/UnivAICharGen/blob/master/wildcards/Yaml%20Tags.txt)
 
-This list will be much more useful once Autocompleted Tags are in Umi, and they will be soon. Perhaps by the time you read this guide, they'll have been in for days, weeks, or even months. With an Autocompleted Tag, you'll be able to quickly string together tags that usually appear together.
+If you ever want to know what ALL the tags consist of inside Umi AI, I will be keeping that document up to date with any tags I add.
 
-For now, let's list off the 'types' of tags that appear in the file above. Listing every single tag and describing it would take forever, and it will be outdated sooner rather than later, as I continue to add content into Umi.
+Now, for the next part of this guide, I am going to be writing 'sections' for different types of users. These will start from the simplest ways to use Tags, and gradually move on up to the most complex ways to use Tags.
 
-...................................
+So let's start with...
 
-First we have the Gender and Rating categories. These are largely meta categories that stretch across many different types of tags.
-<details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
+## Basic Users: (Simple and quick)
 
-First, the five genders. These tags apply to Clothing Types, to Sex Prompts, and to anything that might be gendered. Unisex through Male are generally for clothing, while Futanari/Femboy are more for body types, or specific presets. Note that for the last two, there are many more prompts to come but at the moment, they are rarely used.
+You've never used image creator AIs before, or you have but you're not good at all that prompt-making mumbo jumbo. You don't want to spend hours or days just learning how to make a decent goddamn waifu! Well, this guide is for you.
 
- - Unisex (Clothing with this tag can be for men or women.)
+<details><summary>BASIC USERS: CLICK TO OPEN SPOILER!</summary>
 
- - Female (Traditionally female clothing, like bras and panties and skirts.)
+Umi AI comes in with a bunch of Preset tags. These are really handy to start dipping your toes into the basic functionality it can perform, while also still having a HUGE range of variability in the characters and scenes you will get. As of the time of this guide's writing, Umi AI is chiefly coded for female characters, but in the future males will be broadly added, along with landscape scenes, space battles, robots, etc.
 
- - Male (Traditionally male clothing. Note that in society, most women can publicly wear men's clothing, but the opposite is often not true. Therefore this tag will have the fewest entries in general.)
+To start using presets, just type:
 
- - Futanari (Only used for specific sex prompts that generate female characters with penises)
+<[Preset]>
 
- - Femboy (Only used for specific sex prompts that generate male characters with feminine traits/appearances)
+That's it! You will instantly begin generating one of the hundreds of presets already loaded into Umi AI.
 
-Next are the Rating tags. They are a bit vague, but as I've described above, each one has a specific purpose. In the future I may consolidate them, or make them apply to more things. Note that there is significant overlap with the Modest, Sexywear, and Fetishwear tags I later came to use.
+But you can add some granularity. What if you're not into NSFW content? Umi comes preloaded with Sex Prompts and nude-biased characters, so maybe you want to disable those.
 
- - Accu-Rating (This tag means that if you generate a SFW or NSFW article of clothing, it will always show a level of skin appropriate for the rating you've chosen. If you use SFW, the clothing will cover the body. If you do NSFW, the opposite will be true.)
+You can either do:
 
- - Random (This tag is one I will probably phase out by deleting any keywords that have it. It generally means that if you generate that Keyword, the clothing style will be all over the place. You might get a dress, or pants, or even a hat. The AI simply doesn't know what that piece of clothing actually is.
+<[Preset][SFW]>
 
- - Streamer (I made this for a friend of mine. If you generate clothing with this tag and use SFW, the clothing will ALWAYS cover up the skin and not be too sus for Youtube.)
+OR you can do:
 
- - SFW (This is for individual pieces of clothing. This piece of clothing always generates SFW. Not often used.)
+<[Preset][--NSFW]>
 
- - NSFW (This is for individual pieces of clothing. This piece of clothing always generates NSFW. Not often used.)
+These do effectively the same thing, sort of. The [--NSFW] notation means that you will be 'excluding' a tag from loading. Meanwhile, the [SFW] notation means only SFW presets will be loaded. These might seem like the same thing, but if there are any presets that have not been labeled as SFW or NSFW, the former will exclude those, while the latter will not.
 
- - HighSFW (This is for fullbody articles of clothing. This particular one will always cover up the entire body and be quite modest.)
+Basically, if you don't want something to appear, you should generally _exclude_ the tag for it. Don't 'include' the tag for its opposite.
 
- - MedSFW (This is for fullbody articles of clothing. This particular one will usually cover up most of the body but you can expect to see cleavage, hips, etc. Still pretty SFW.)
+Here are a list of commonly recommended presets I give out to newbies. Just paste one of these in at a time along with some standard image generation settings and hit generate.
 
- - LowSFW (This is for fullbody articles of clothing. This particular one is intended only for lingerie and bikinis. Items with this tag will expose a lot of skin, but still cover up the private bits.)
+`<[RandGirl]>` = Generate a completely random girl!
 
- - LowNSFW (This is for fullbody articles of clothing. This particular one will cover up most of the body, but the genitals will usually be exposed, such as with Breastless clothing.)
+`<[RandGirl][SFW|--NSFW]>` Same, but without any chance of seeing NSFW content.
 
- - MedNSFW (This is for fullbody articles of clothing. This particular one is reserves for fetish outfits that are inherently sexual and leave the body exposed. BDSM outfits are one such example.)
+`<[RandGirl][--SFW|NSFW]>`Same, but highly biased toward seeing NSFW content.
 
- - HighNSFW (This just means total nudity. Rarely used. Some pieces of clothing will generate with scraps of clothing, but will often just display nothing at all.)
+`<[Presets]>` Generate from ANY of the presets in Umi.
 
-Speaking of which:
+`<[Presets][SFW|--NSFW]>` Same, but without any chance of seeing NSFW content.
 
- - Form-Fitting
+`<[Presets][--SFW|NSFW]>` Same, but highly biased toward seeing NSFW content.
 
- - Skintight
+`<[Presets][Species]>` Want to see some of the Specialized Species I've made? These include angels, demons, golems, etc. 
+Some of them are NSFW, so specify --NSFW if that bothers you. These are mainly nude Nymphs and the like
 
- - Transparent
-
- - Open Front
-
- - Cleavage Cutout
-
- - Cleavage
-
- - Deep-V
-
- - Sideboob
-
- - Underboob
-
- - Breasts Hanging
-
- - Exposed Upper
-
- - Exposed Lower
-
- - Visible Belly
-
-These tags describe different states clothing can be in. Most useful for excluding states you don't want to see. Maybe you want clothing that exposes the navel, but the boobs aren't visible? Try `<[Fullbody][Exposed Belly][--Exposed Upper]>`
-
-Will you get a result? I don't know! Maybe! (Autocomplete will make this much simpler to find out)
 </details>
-...................................
-
-The following tags are all related to [Meta.yaml](https://github.com/Klokinator/UnivAICharGen/blob/master/wildcards/Meta.yaml).
-<details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
-
- - Meta (Only include this tag to ensure you don't accidentally pick some Preset with one of the tags below. Maybe a Preset that has the Location tag? Could happen)
-
- - Camera Angle (Assigns a random camera angle, like POV, Cowboy Shot, Full Body, etc))
-
- - Emotions (Gives a random emotion, like being happy, sad, etc.)
-
- - Positive (Use in tandem with <[Emotions]> to make the character lean toward happiness. Use [--NSFW] to exclude the Ahegao expression.)
-
- - Neutral (Use in tandem with <[Emotions]> to make the character lean toward neutrality.)
-
- - Negative (Use in tandem with <[Emotions]> to make the character lean toward sadness, anger, etc.)
-
- - Pose (Picks a random pose for the character)
-
- - Location (Picks a random location for the scene)
-
-Note that there are some Locations that include Poses. Because of this, you often want to do either:
-
-`<[Location]>`
-
-OR
-
-`<[Location][--Pose]>, <[Pose][--Location]>`
-
-The former will pick something like:
-
-`{Against|beside} Chain-link Fence In Alley`
-
-The latter will give you:
-
-`Arms Up, {Standing|kneeling|leaning|squatting|crossed Legs|on Knees},` AND `Classroom`
-</details>
-...................................
-
-Next, we have the Body Attribute Tags. These almost all refer to Body.yaml but there may be overlap with Presets.yaml
-<details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
-
- - Body Attribute (Add this to ensure you're picking an attribute for the character))
-
- - Age (Using only this sets a random age for the character. If you do not specify a gender, like [Male], it will be a random gender.)
-
- - Young (Include this with Age to make the character young. Include a gender to lean toward either lolis or shotas.)
-
- - Adult (Include this with Age to make the character a teenager to adult. Include a gender to lean toward teenage and adult men/women.)
-
- - Old (Include this with Age to make the character older. Note that AI is extremely biased against old characters. This really make them look 40, tops. Trying to make grandmothers or grandfathers is nearly impossible.)
-
- - Body Mass (Picks a random body type, like scrawny, muscular, fit, tall, short, etc. Expect improvements to this in the future.)
-
- - Skin Color (Picks a random skin color. Will be expanded in the future to allow for specifying human skin colors or more exotic ones from the rainbow. Right now, it's both.)
-
- - Hair Style (Picks a random hairstyle. In the future, you will be able to specify gendered cuts. For now, they're all unisex.)
-
- - Hair Length (Picks a random hair length.)
-
- - Hair Color Types (Hair can be colored in many different ways. Two-tone, colored tips, etc. This picks a style, then applies one or more colors based on the style. If you include this, do not include [Hair Color] as it's auto-added)
-
- - Hair Color (Picks one random hair color. Only include if you did not use [Hair Color Styles].)
-
- - Demi Ears (Gives a random set of fantasy ears. These are NOT headwear, like cat ears atop the head. These replace the actual human ears. Not much variety here, mostly just elf and demon ears.)
-
- - Eye Type
-
- - Eye Color
-
- - Facial Decorations (Gives a blush, freckles, something random)
-
- - Tattoos (Can put a variety of tattoos on the body)
-
- - Breast Size (Gives a random breast size. Can be specified with the modifiers below. NOTE: Women with specified breast sizes can remain SFW, but the same is not true of males. Blame the AI.)
-
- - Penis Size (Gives a random penis size. Can be specified with the modifiers below. NOTE: Male characters you assign a penis size will heavily gen pantsless.)
-
- - Small (Makes penises/breasts either nonexistent or very small)
-
- - Average (Average sized)
-
- - Large (A healthy large size)
-
- - Giant (Usually a ridiculous size beyond belief, absolutely comical)
-
-Note: The tag <[RandHair]> can be substituted for all the Hair tags listed above. It will automatically pick a random hair style, length, and color type. Also expect me to add more shorthand tags like RandHair in the future.
-</details>
-...................................
-
-Next we have the Formality tags. There is a good bit of overlap here with the Ratings tags for SFW/NSFW. I need to do a lot of work to clean it all up.
-<details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
-
- - Daywear (Sundresses, things you're wear in the summer)
-
- - Eveningwear (Sexy clothing for a night on the town, like cocktail dresses)
-
- - Nightwear (Negligees, lingerie, bedroomwear)
-
- - Modest (Basically the HighSFW tag.)
-
- - Sexywear (Basically the LowSFW and LowNSFW tags combined.)
-
- - Erotic (BDSM outfits, essentially MedNSFW.)
-
- - Swimwear (Heavy overlap with Beachwear. Might remove Beachwear entirely. Mostly meant for swimming trunks.)
-
- - Beachwear (Most useful for things like Scuba equipment or things specifically for the SEA and not a traditional swimming pool.)
-
- - Sports (Jerseys, clothing for ballgames, etc)
-
- - Athletic (Muscle shirts, stuff like that)
-
- - Athleisure (Sports bras fit under this category. The last several tags all need more definitions or to get merged.)
-
- - Casual (Clothes you could wear around the house or out and about.)
-
- - Informal (Informal occasions are essentially like special company dinners. Overlap with Eveningwear.)
-
- - Formal (The next four tags are all for things like business suits and whatnot. Need some editing.)
-
- - Professional
-
- - Functional
-
- - Occupation
-
- - Business
-
- - Winterwear (Coats, jackets, parkas, other heavy clothing items.)
-
-Note that clothing tags are VERY work in progress. I have a lot of tasks I need to do to clean them up.
-</details>
-...................................
-
-This next section is very important. This is the TRUE core of the clothing tags system. I devised this to allow for true Character Creation using slots on the body. Every body slot I could think of should be represented like you would see in a MMO character creator.
-<details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
-
- - Fullbody (This tag is for fullbody OUTFITS. Fireman Uniform, Clown Costume, Maid Outfit, etc. This one does not mix well with the Torso or Waist slots.)
-
- - Halo (This is the 'above the head' slot, which afaik, is only for angel halos. Just do <[Halo]> if you want an angel halo on your character. More styles will come in the future.)
-
- - Head Top (This is for HEADWEAR, much like the Headwear tag itself. Notably though, this is restricted to Animal Ears, Headdresses like for maids, and other things that go atop the hair.)
-
- - Head Sides (This is for horns. Specifically, demon, bull, etc horns. These are meant to jut out from above the ears.)
-
- - Forehead (Meant for single forehead horn, bindis, forehead jewels, tiaras, and so on. Needs more content.)
-
- - Ears (Meant for Demi Ears.)
-
- - Earrings (Self explanatory.)
-
- - Eyewear (Eyeglasses, goggles, blindfolds, other such accessories.)
-
- - Mouthwear (Note that the character mouths are very hard to 'decorate' right now due to AI limitations. In the future this might include various BDSM gags, braces, etc)
-
- - Half Helms (Heavy headwear that covers the head but leaves the face exposed.)
-
- - Full Helms (Full helmets that cover the entire head. Think like Crusaders or Medieval knights.)
-
- - Neckwear (Ties, scarves, necklaces, capes, etc)
-
- - Back Slot (Mostly wings and jetpacks, but can also be for capes)
-
- - Shoulders (Pauldron armor, stuff like that)
-
- - Arms (Long gloves, armbands, long sleeved shirts...)
-
- - Elbows (Elbow gloves mostly)
-
- - Wrists (Mittens, gloves, wristwatches, etc)
-
- - Hands (Rings, mittens, knuckle gloves, etc)
-
- - Breasts (While shirts do cover the breasts, this is typically for bras and nipplewear, which AI currently doesn't support but may in the future include nipple rings and the like)
-
- - Belly (Belly chains, clothes that cover the belly, belly sashes, etc)
-
- - Torso (These are shirts, blouses, the VAST majority of normal clothing options. This is one of two bread-and-butter tags you should use for random clothing)
-
- - Chestplate (Heavy armor that 'overpowers' most other clothing options. Goes over top of all other items and usually takes up the whole chest and even the arms.)
-
- - Upper Body (ANYTHING on the upper body can get with this tag. That includes armwear, headwear, etc. This is a VERY random tag to use.)
-
- - Tails (Animal tails, demon tails, etc, note that tails look like shit in current AI but they might improve in the coming weeks/months)
-
- - Lower Body (ANYTHING from the waist down)
-
- - Waist (These are pants, shorts, skirts, the VAST majority of normal clothing options. This is one of two bread-and-butter tags you should use for random clothing)
-
- - Underwear (Panties only. Does not apply to bras; use [Breasts] or [Bras] for those.)
-
- - Legs (These are for garter belts, longer pants, etc.)
-
- - Kneepads (Will add these eventually)
-
- - Feet (Shoes, boots, high heels, and so on)
-
-The 'slot' section is the Core of Umi's clothing randomization. Pick a slot, maybe add a gender modifier, or a material type, or choose SFW/NSFW, and let the magic happen.
-</details>
-...................................
