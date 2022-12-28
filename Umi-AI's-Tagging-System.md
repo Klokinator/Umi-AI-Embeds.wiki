@@ -79,7 +79,11 @@ Hell, you can even do:
 
 `<[upper body][cloth|lace|frills|nylon][bra]>` = Here the system would pick a bra that is either cloth, lace, nylon, or one that has frills.
 
-These can get really advanced., and I've only scratched the surface. If you want to do more creative things, join the Umi AI Discord and ask for help in the Tag Questions channel.
+`<[upper body][50%cloth|20%lace|20%frills|20%nylon][bra]>` = Here you can see that I have weighted the options with the percentage numbers. You will also notice the numbers don't add up to 100%. They don't have to! You have a 50% chance to get Cloth, and a 60% chance to get one of the other three, for 110% total. But you can also do:
+
+`<[upper body][50%cloth|lace|frills|nylon][bra]>` = In this case, Cloth has a 50% chance to roll. The rest of the numbers will take the remaining 50% (it tries to add up to 100 unless you specify numbers higher than that) and divvies out the remaining percentage among the rest. Good for weighing options more/less fairly according to your tastes.
+
+These can get really advanced, and I've only scratched the surface. If you want to do more creative things, join the Umi AI Discord and ask for help in the Tag Questions channel.
 
 # https://discord.gg/UmiAI
 
@@ -121,7 +125,7 @@ You've never used image creator AIs before, or you have but you're not good at a
 
 <details><summary>BASIC USERS: CLICK TO OPEN SPOILER!</summary>
 
-Umi AI comes in with a bunch of Preset tags. These are really handy to start dipping your toes into the basic functionality it can perform, while also still having a HUGE range of variability in the characters and scenes you will get. As of the time of this guide's writing, Umi AI is chiefly coded for female characters, but in the future males will be broadly added, along with landscape scenes, space battles, robots, etc.
+Umi AI comes with a bunch of Preset tags. These are really handy to start dipping your toes into the basic functionality it can perform, while also still having a HUGE range of variability in the characters and scenes you will get. As of the time of this guide's writing, Umi AI is chiefly coded for female characters, but in the future males will be broadly added, along with landscape scenes, space battles, robots, etc.
 
 To start using presets, just type:
 
