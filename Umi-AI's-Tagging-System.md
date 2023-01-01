@@ -89,6 +89,39 @@ These can get really advanced, and I've only scratched the surface. If you want 
 
 </details>
 
+A user on the Umi Discord (Acee) created a handy reference list. You can use this list to remember all the different ways of formatting tags.
+
+<details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
+
+UmiAi Quick Reference
+
+* `{a|b|c|...}` will pick one of `a`, `b`, `c`, ...
+* `{x-y$$a|b|c|...}` will pick between `x` and `y` of `a`, `b`, `c`, ...
+* `{x$$a|b|c|...}` will pick `x` of `a`, `b`, `c`, ...
+* `{x-$$a|b|c|...}` will pick atleast `x` of `a`, `b`, `c`, ...
+* `{-y$$a|b|c|...}` will pick upto `y` of `a`, `b`, `c`, ...
+* `{x%a|...}` will pick `a` with `x`% chance otherwise one of the rest
+
+* `__text__` will pick a random line from the file `text`.txt in the wildcard folder
+
+* `<[tag]>` will pick a random item from yaml files in wildcard folder with given `tag`
+* `<[tag1][tag2]>` will pick a random item from yaml files in wildcard folder with both `tag1` **and** `tag2`
+* `<[tag1|tag2]>` will pick a random item from yaml files in wildcard folder with `tag1` **or** `tag2`
+* `<[--tag]>` will pick a random item from yaml files in wildcard folder that does not have the given `tag`
+* `<file:[tag]>` will pick a random item from yaml file `file`.yaml in wildcard folder with given tag
+
+WebUI Prompt Reference
+
+* `(text)` emphasizes text by a factor of 1.1
+* `[text]` deemphasizes text by a factor of 0.9
+* `(text:x)` (de)emphasizes text by a factor of x
+* `\(` or `\)` for literal parenthesis in prompt
+* `[from:to:when]` changes prompt from `from` to `to` after `when` steps if `when` > 1 or after the fraction of `current step/total steps` is bigger than `when`
+* `[a|b|c|...]` cycles the prompt between the given options each step
+* `text1 AND text2` creates a prompt that is a mix of the prompts `text1` and `text2` can be modified by adding `:x` like `text1:x AND text2:y`
+
+</details>
+
 By using <[Tags]>, you can add a degree of randomization that will vary up your prompts in interesting ways. This guide is all about teaching you how to master this power.
 
 ![enter image description here](https://i.imgur.com/52zItrH.png)
@@ -165,9 +198,3 @@ Here are a list of commonly recommended presets I give out to newbies. Just past
 Some of them are NSFW, so specify --NSFW if that bothers you. These are mainly nude Nymphs and the like
 
 </details>
-
-# THIS GUIDE IS A WORK IN PROGRESS.
-
-More coming soon. Join the Discord if you want to learn more!
-
-https://discord.gg/UmiAI
