@@ -17,7 +17,7 @@ What Umi AI can now do is create randomizable Tags which choose random Keywords,
 
 `SFW, 1girl, solo focus, full body, __Art Styles__, <[Camera Angle]>, <[Emotions]>,  <[Pose][--Locations]>, <[Location][--Pose]>, <[Torso][--Sexywear][--Tails]>, <[Waist][--Sexywear]>, <[Age][Female][Adult]>, <[RandHair]>`
 
-The above prompt is, essentially, the <[RandGirl]> prompt I currently have baked into Umi AI. It is the sort of thing you can do now which you could not do prior to v0.3 and is what today's post is all about.
+The above prompt is, essentially, the <[AIOGirl]> prompt I currently have baked into Umi AI. It is the sort of thing you can do now which you could not do prior to v0.3 and is what today's post is all about.
 
 Here are what those tags mean, in order of appearance:
 <details><summary>CLICK TO EXPAND THIS SPOILER!</summary>
@@ -32,9 +32,9 @@ Here are what those tags mean, in order of appearance:
 
 - `<[Location][--Pose]>` = This puts the character inside a randomized location. For example, a Castle, a Courtyard, the Big City, New York, a Farm, and so on. Note that this tag excludes Poses for a reason I'll get into later.
 
-- `<[Torso][--Sexywear]>` = This gives the character one random piece of clothing on their Torso. This could be a shirt, a blouse, a sweater, a bra, whatever. This is a SFW RandGirl prompt, so it excludes 'Sexywear' like Lingerie or fetish outfits.
+- `<[Torso][--Sexywear]>` = This gives the character one random piece of clothing on their Torso. This could be a shirt, a blouse, a sweater, a bra, whatever. This is a SFW AIOGirl prompt, so it excludes 'Sexywear' like Lingerie or fetish outfits.
 
-- `<[Waist][--Sexywear][--Tails]>` = This gives the character one random piece of clothing on their Waist. This could be a pair of shorts, pants, a skirt, panties, whatever. This is a SFW RandGirl prompt, so it excludes 'Sexywear' like Lingerie or fetish outfits. I also excluded Tails because you tend to get those annoyingly often. I might change how they work in a future update.
+- `<[Waist][--Sexywear][--Tails]>` = This gives the character one random piece of clothing on their Waist. This could be a pair of shorts, pants, a skirt, panties, whatever. This is a SFW AIOGirl prompt, so it excludes 'Sexywear' like Lingerie or fetish outfits. I also excluded Tails because you tend to get those annoyingly often. I might change how they work in a future update.
 
 - `<[Age][Female][Adult]>` = This gives the character physical parameters befitting a certain age. In this case, I've set it to the middle option, adult. Note that AI is VERY biased, so even though there are three options (Young, Adult, and Old) you mostly only get either lolis with Young, or young women with Adult. Even when using the Old tag you don't tend to get old women, and that's a shame.
 
@@ -182,11 +182,11 @@ Basically, if you don't want something to appear, you should generally _exclude_
 
 Here are a list of commonly recommended presets I give out to newbies. Just paste one of these in at a time along with some standard image generation settings and hit generate.
 
-`<[RandGirl]>` = Generate a completely random girl!
+`<[AIOGirl]>` = Generate a completely random girl!
 
-`<[RandGirl][SFW|--NSFW]>` Same, but without any chance of seeing NSFW content.
+`<[AIOGirl][SFW|--NSFW]>` Same, but without any chance of seeing NSFW content.
 
-`<[RandGirl][--SFW|NSFW]>`Same, but highly biased toward seeing NSFW content.
+`<[AIOGirl][--SFW|NSFW]>`Same, but highly biased toward seeing NSFW content.
 
 `<[Presets]>` Generate from ANY of the presets in Umi.
 
