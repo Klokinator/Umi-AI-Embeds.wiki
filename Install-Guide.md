@@ -43,7 +43,7 @@ You can also install the Stable Diffusion model, version 1.5. As of this moment,
 
 Once you finish installing and downloading stuff, the installer will close. A folder will open up at the install location with a Launcher shortcut. Run it.
 
-![](https://i.imgur.com/FpzKu9y.png)
+![](https://i.imgur.com/gjkK5mh.png)
 
 I recommend toggling the options like so:
 
