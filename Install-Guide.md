@@ -101,4 +101,4 @@ For right now though, I advise that if you run into any issues or have any quest
 
 Next post, learn about what makes Umi AI worth using in the first place!
 
-### [Umi AI: The Ultimate Character Creator](https://www.patreon.com/posts/umi-ai-ultimate-73560593)!
+### [Umi AI: Advanced YAML Tagging](https://github.com/Klokinator/Umi-AI/wiki/Umi-AI's-Tagging-System)!
