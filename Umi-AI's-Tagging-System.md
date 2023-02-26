@@ -188,13 +188,13 @@ Here are a list of commonly recommended presets I give out to newbies. Just past
 
 `<[AIOGirl][--SFW|NSFW]>`Same, but highly biased toward seeing NSFW content.
 
-`<[Presets]>` Generate from ANY of the presets in Umi.
+`<[Preset]>` Generate from ANY of the presets in Umi.
 
-`<[Presets][SFW|--NSFW]>` Same, but without any chance of seeing NSFW content.
+`<[Preset][SFW|--NSFW]>` Same, but without any chance of seeing NSFW content.
 
-`<[Presets][--SFW|NSFW]>` Same, but highly biased toward seeing NSFW content.
+`<[Preset][--SFW|NSFW]>` Same, but highly biased toward seeing NSFW content.
 
-`<[Presets][Species]>` Want to see some of the Specialized Species I've made? These include angels, demons, golems, etc. 
+`<[Preset][Species]>` Want to see some of the Specialized Species I've made? These include angels, demons, golems, etc. 
 Some of them are NSFW, so specify --NSFW if that bothers you. These are mainly nude Nymphs and the like
 
 </details>
