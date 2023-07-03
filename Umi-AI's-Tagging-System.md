@@ -186,7 +186,7 @@ Here are a list of commonly recommended presets I give out to newbies. Just past
 
 `<[AIOGirl][SFW|--NSFW]>` Same, but without any chance of seeing NSFW content.
 
-`<[AIOGirl][--SFW|NSFW]>`Same, but highly biased toward seeing NSFW content.
+`<[AIOGirl][--SFW|NSFW]>` Same, but highly biased toward seeing NSFW content.
 
 `<[Preset]>` Generate from ANY of the presets in Umi.
 
